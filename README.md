@@ -307,11 +307,11 @@ rm outreach.db
 
 ## License
 
-[Specify your license here - MIT, Apache 2.0, etc.]
+MIT License - See [LICENSE](LICENSE) file for details.
 
 ## Contact
 
-For questions or support, contact: [your-email@example.com]
+For questions or support, contact: ganesh957kumar@gmail.com
 
 ---
 
