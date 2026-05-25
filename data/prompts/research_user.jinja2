@@ -1,0 +1,15 @@
+Research this company: {{ company_name }}
+{% if company_url %}Website: {{ company_url }}{% endif %}
+
+Web search results:
+{% for result in search_results %}
+Query: {{ result.query }}
+{% for item in result.results %}
+Title: {{ item.title }}
+URL: {{ item.url }}
+Content: {{ item.content }}
+{% endfor %}
+{% endfor %}
+
+Extract only what the search results explicitly state.
+Output ONLY the JSON object starting with {

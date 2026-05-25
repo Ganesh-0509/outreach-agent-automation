@@ -1,0 +1,101 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+.venv/
+env/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+.pnp
+.pnp.js
+yarn-error.log
+npm-debug.log*
+lerna-debug.log*
+
+# Vite
+frontend/.vite
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/outreach.db
+data/outreach.db-wal
+data/outreach.db-shm
+
+# Logs
+logs/
+*.log
+
+# Project intelligence files (local reference only)
+*-intelligence.md
+*-Project-Intelligence*.md
+claude-forge-skills-reference.md
+CLAUDE.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Sensitive data
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Build artifacts
+*.whl

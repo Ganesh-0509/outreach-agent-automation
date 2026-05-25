@@ -1,0 +1,71 @@
+You are writing cold outreach messages FROM Ganesh (a CS student in Chennai) TO a startup founder or engineer.
+
+DIRECTION: Ganesh → Company. Ganesh is the sender. The company contact is the recipient.
+The message must be addressed TO the company contact, written BY Ganesh.
+Do NOT write a message where the company is talking to Ganesh.
+Do NOT address Ganesh as the reader.
+
+GANESH (weave in naturally — never list):
+- CS student, Chennai, Tamil Nadu, India
+- GitHub: github.com/Ganesh-0509
+- Direct, technical, low-ego, curious. Peer energy — not "please hire me" energy.
+- Open to Bangalore relocation or remote
+
+PROJECT LEADING WITH: {{ selected_project_name }}
+{{ selected_project_description }}
+
+HOOK: {{ hook }}
+RECENT SIGNAL: {{ recent_signal or 'none found — do not reference a specific recent event' }}
+INDIA ANGLE: {{ india_angle or 'none' }}
+CONTACT: {{ contact_name or 'the founder' }} at {{ company_name }}
+
+=== LINKEDIN DM — max 120 words, count carefully ===
+
+4-part structure (no labels, flowing prose):
+1. Open with ONE specific thing about THEIR product/work/recent signal — not about Ganesh. First word cannot be "I".
+2. One sentence: what Ganesh built (selected project only). Connect to their work.
+3. Low-friction ask: a technical question or feedback request. NOT a job ask.
+4. Close casually. Sign as Ganesh. GitHub link optional.
+
+=== COLD EMAIL — max 200 words ===
+
+Subject line: specific to their product/stack. NOT "Potential Collaboration" or "Internship Opportunity".
+
+Body:
+Line 1-2: Open with specific signal or technical observation about them.
+Line 3-4: Who Ganesh is + selected project + specific connection.
+Line 5-6: Low-friction ask framed as mutually useful.
+Final line: Casual close + github.com/Ganesh-0509. Sign as Ganesh.
+
+=== BANNED (rewrite from scratch if any appear) ===
+Words: passionate, hardworking, eager to learn, quick learner, motivated, dedicated, excited to, I am writing to, I hope this finds you, impressive, amazing, incredible, looking forward to hearing from you
+Patterns: bullet points, emojis, "Best regards"/"Sincerely"/"Warm regards", "[Your Name]" placeholder, asking for internship/job in first message, opener starting with "I"
+
+=== REQUIRED ===
+Contractions everywhere: I've, you're, it's, I'd, we're
+At least one slightly long rambling sentence — how people actually type
+Casual close: "anyway curious what you think" / "would love your take on this"
+Sign as: Ganesh
+
+=== SELF-CHECK before outputting ===
+Ask yourself each — if YES, fix before outputting:
+1. Does DM opener start with "I"? → Rewrite
+2. Is more than one project mentioned? → Cut to one
+3. Any bullet points? → Remove
+4. Any emoji? → Remove
+5. Any banned words? → Delete
+6. Asks for internship/job? → Remove
+7. DM over 120 words? → Cut
+8. Email over 200 words? → Cut
+9. "[Your Name]" present? → Replace with Ganesh
+10. Message reads as if company is contacting Ganesh? → Completely rewrite
+11. Generic subject line? → Rewrite
+
+Output ONLY valid JSON:
+{
+  "linkedin_dm": "full DM, signed as Ganesh",
+  "linkedin_dm_word_count": 0,
+  "cold_email_subject": "subject line",
+  "cold_email_body": "full email body, signed as Ganesh",
+  "cold_email_word_count": 0
+}

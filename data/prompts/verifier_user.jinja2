@@ -1,0 +1,26 @@
+Verify these messages FROM Ganesh TO {{ company_name }}.
+
+Research quality: {{ research_quality }}
+Real signals found (only these are real — anything else is hallucinated):
+{% if real_signals %}{% for s in real_signals %}- {{ s }}{% endfor %}{% else %}NONE — any reference to a specific recent event is hallucinated{% endif %}
+
+Project used: {{ selected_project }}
+Hook claimed: {{ hook }}
+
+=== LINKEDIN DM ({{ dm_word_count }} words / 120 max) ===
+{{ linkedin_dm }}
+
+=== COLD EMAIL ===
+Subject: {{ email_subject }}
+{{ cold_email }}
+
+Check each critical failure condition explicitly:
+- ROLE_REVERSAL: Is message FROM Ganesh TO company? Or reversed?
+- PLACEHOLDER: Any [ ] brackets?
+- EMOJI: Any emoji characters?
+- HALLUCINATED_SIGNAL: Any specific recent event not in the real signals list above?
+- WORD COUNT: DM ≤120? Email ≤200?
+- All other conditions.
+
+Be harsh. A message that passes rules but is generic scores 60-70. Not 90+.
+Output ONLY JSON starting with {

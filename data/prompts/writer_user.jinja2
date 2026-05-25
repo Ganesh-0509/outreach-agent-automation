@@ -1,0 +1,25 @@
+Write outreach FROM Ganesh TO {{ company_name }}.
+
+COMPANY:
+{{ research.name }} — {{ research.core_problem }}
+Product: {{ research.product_description }}
+Stack: {{ research.tech_stack | join(', ') if research.tech_stack else 'unknown' }}
+Location: {{ research.location }}
+Founders: {% for f in research.founders %}{{ f.name }}{% endfor %}
+Recent signals: {% if research.recent_signals %}{% for s in research.recent_signals %}{{ s.summary }}{% endfor %}{% else %}none — do not invent any{% endif %}
+India connection: {{ research.india_connection or 'none' }}
+
+OUTREACH PARAMS:
+Lead project: {{ selected_project_name }}
+Hook: {{ hook }}
+Signal to reference: {{ recent_signal or 'none — do not invent one' }}
+Contact: {{ contact_name or 'the founder' }}
+India angle: {{ india_angle or 'none' }}
+
+{% if verifier_feedback %}
+PREVIOUS ATTEMPT FAILED. Verifier feedback:
+{{ verifier_feedback }}
+Fix ALL issues mentioned above. Do not repeat the same mistakes.
+{% endif %}
+
+Output ONLY JSON starting with {

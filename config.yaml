@@ -1,0 +1,75 @@
+# Outreach Agent Configuration
+
+llm:
+  # Provider: "groq" (free, fast), "anthropic" (quality), "bytez" (cheap), "ollama" (local), "openai"
+  provider: "groq"
+  # Groq base URL (OpenAI-compatible)
+  base_url: "https://api.groq.com/openai/v1"
+  # Primary model — Llama 3.3 70B on Groq (free tier)
+  primary_model: "llama-3.3-70b-versatile"
+  # Quality model — same for now (Groq's best)
+  quality_model: "llama-3.3-70b-versatile"
+  # Fallback model
+  fallback_model: "llama-3.1-8b-instant"
+  # Max retries per LLM call
+  max_retries: 3
+  # Temperature for creative writing (higher = more natural variance)
+  writing_temperature: 0.9
+  # Temperature for analytical tasks (lower = deterministic)
+  analysis_temperature: 0.1
+  # Max response tokens
+  max_tokens: 1500
+
+user:
+  name: "Ganesh"
+  github: "github.com/Ganesh-0509"
+  location: "Chennai, Tamil Nadu, India"
+  role: "CS student"
+  looking_for: "internship (summer/fall 2026)"
+  open_to: "Bangalore relocation or remote"
+
+  # Projects to use in outreach (key = identifier, value = display name)
+  projects:
+    campusync:
+      name: "CampusSync Edge AI"
+      description: "Full-stack career intelligence platform for Indian campus students"
+      stack: "FastAPI, React, Supabase, scikit-learn, ONNX edge inference"
+      lead_with_when: "Agentic AI, automation, developer tools, API infra, EdTech"
+    credifi:
+      name: "Credifi"
+      description: "ML-based credit scoring and financial credibility platform"
+      stack: "Python, scikit-learn, SHAP, Fairlearn, Merkle Tree"
+      lead_with_when: "FinTech, credit, lending, compliance, payments"
+    mediassistai:
+      name: "MediAssistAi"
+      description: "LLM-powered clinical assistant for symptom triage and medical Q&A"
+      stack: "Python, LLM integration, medical NLP"
+      lead_with_when: "Healthcare AI, clinical workflows, medical LLMs"
+
+outreach:
+  # Max word limits (hard caps)
+  linkedin_dm_max_words: 120
+  cold_email_max_words: 200
+
+  # Quality threshold (0-100) — below this triggers auto-rewrite
+  quality_threshold: 60
+
+  # Max rewrite attempts before human review
+  max_retries: 3
+
+  # Banned phrases (instant fail)
+  banned_phrases:
+    - "I hope this message finds you well"
+    - "I came across your company and was impressed"
+    - "I am a passionate and dedicated student"
+    - "As someone who"
+    - "I know you're very busy"
+    - "Best regards"
+    - "Sincerely"
+    - "I am writing to express my interest"
+    - "I would be a great fit"
+    - "Please find my resume attached"
+
+portfolio:
+  # Path to intelligence files
+  intelligence_dir: "./data/intelligence"

@@ -1,0 +1,13 @@
+Select the right project and hook for: {{ company_name }}
+
+COMPANY DATA:
+Name: {{ research.name }}
+Core problem: {{ research.core_problem }}
+Product: {{ research.product_description }}
+Tech stack: {{ research.tech_stack | join(', ') if research.tech_stack else 'unknown' }}
+Founders: {% for f in research.founders %}{{ f.name }} ({{ f.background }}){% endfor %}
+India connection: {{ research.india_connection or 'none' }}
+Recent signals: {% if research.recent_signals %}{% for s in research.recent_signals %}{{ s.summary }}{% endfor %}{% else %}none found{% endif %}
+Research quality: {{ research.research_quality }}
+
+Output ONLY JSON starting with {
